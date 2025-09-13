@@ -24,7 +24,7 @@ document.addEventListener('DOMContentLoaded', function() {
     // 密码验证
     submitPassword.addEventListener('click', function() {
         const password = passwordInput.value.trim();
-        if (password === '123456') {
+        if (password === '520_Cooper') {
             passwordModal.classList.add('hidden');
             mainContent.classList.remove('hidden');
             // 保存登录状态到本地存储，有效期1小时
